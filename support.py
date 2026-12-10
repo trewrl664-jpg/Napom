@@ -9,7 +9,7 @@ from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import CommandHandler, ContextTypes, MessageHandler, filters
 
 BTN_SUPPORT = "🆘 Поддержка"
-SUPPORT_URL = os.getenv("SUPPORT_URL", "https://t.me/ваш_канал")
+SUPPORT_URL = os.getenv("SUPPORT_URL", "https://t.me/Faha1337")
 
 
 async def support(update: Update, context: ContextTypes.DEFAULT_TYPE):
